@@ -11,17 +11,38 @@
   },
   "mapping": {
     "fields": {
-      "order_id": "id",
-      "amount": "total",
-      "currency": "currency",
-      "discount": "discountAmount",
-      "shipped": "shipped"
+      "order.id": "transaction.reference_id",
+      "order.details.amount": "billing.total_amount",
+      "order.details.currency": "billing.currency_code",
+      "customer.name": "user.full_name",
+      "customer.address.street": "delivery.address.line1",
+      "customer.address.city": "delivery.address.city",
+      "customer.address.country": "delivery.address.country",
+      "payment.discount": "billing.discount_applied",
+      "payment.method": "billing.payment_type",
+      "shipping.shipped": "delivery.status.is_shipped",
+      "shipping.carrier": "delivery.carrier_name"
     },
     "derived": {
-      "discounted": {
+      "billing.has_discount": {
         "op": "gt",
-        "field": "discount",
+        "field": "payment.discount",
         "value": 0
+      },
+      "delivery.is_domestic": {
+        "op": "eq",
+        "field": "customer.address.country",
+        "value": "US"
+      },
+      "transaction.is_high_value": {
+        "op": "gte",
+        "field": "order.details.amount",
+        "value": 20
+      },
+      "delivery.is_international": {
+        "op": "eq",
+        "field": "shipping.carrier",
+        "value": "UPS"
       }
     }
   }

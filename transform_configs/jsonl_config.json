@@ -6,22 +6,31 @@
     "delimiter": ","
   },
   "output": {
-    "type": "jsonl",
-    "path": "./output/output.jsonl"
+    "type": "json",
+    "path": "./output/output.json"
   },
   "mapping": {
     "fields": {
-      "order_id": "id",
-      "amount": "total",
-      "currency": "currency",
-      "discount": "discountAmount",
-      "shipped": "shipped"
+      "order_id": "transaction.reference_id",
+      "amount": "payment.total",
+      "currency": "payment.currency",
+      "discount": "payment.discount_amount"
     },
     "derived": {
-      "discounted": {
+      "payment.has_discount": {
         "op": "gt",
         "field": "discount",
-        "value": 0
+        "value": "0"
+      },
+      "transaction.is_premium": {
+        "op": "gte",
+        "field": "amount",
+        "value": "15.00"
+      },
+      "payment.discount_tier": {
+        "op": "gte",
+        "field": "discount",
+        "value": "2.00"
       }
     }
   }

@@ -1,42 +1,158 @@
 [
   {
-    "currency": "USD",
-    "discountAmount": 2.5,
-    "discounted": true,
-    "id": "101",
-    "shipped": true,
-    "total": 25.5
+    "billing": {
+      "currency_code": "USD",
+      "discount_applied": 2.5,
+      "has_discount": true,
+      "payment_type": "credit_card",
+      "total_amount": 25.5
+    },
+    "customer": {
+      "address": {
+        "city": "Boston",
+        "country": "US",
+        "street": "123 Main St"
+      },
+      "name": "John Doe"
+    },
+    "delivery": {
+      "address": {
+        "city": "Boston",
+        "country": "US",
+        "line1": "123 Main St"
+      },
+      "carrier_name": "UPS",
+      "is_domestic": true,
+      "is_international": true,
+      "status": {
+        "is_shipped": true
+      }
+    },
+    "order": {
+      "details": {
+        "amount": 25.5,
+        "currency": "USD"
+      },
+      "id": "101"
+    },
+    "payment": {
+      "discount": 2.5,
+      "method": "credit_card"
+    },
+    "shipping": {
+      "carrier": "UPS",
+      "shipped": true
+    },
+    "transaction": {
+      "is_high_value": true,
+      "reference_id": "101"
+    },
+    "user": {
+      "full_name": "John Doe"
+    }
   },
   {
-    "currency": "EUR",
-    "discountAmount": 0,
-    "discounted": false,
-    "id": "102",
-    "shipped": false,
-    "total": 9.5
+    "billing": {
+      "currency_code": "EUR",
+      "discount_applied": 0,
+      "has_discount": false,
+      "payment_type": "paypal",
+      "total_amount": 9.5
+    },
+    "customer": {
+      "address": {
+        "city": "London",
+        "country": "UK",
+        "street": "456 Oak Ave"
+      },
+      "name": "Jane Smith"
+    },
+    "delivery": {
+      "address": {
+        "city": "London",
+        "country": "UK",
+        "line1": "456 Oak Ave"
+      },
+      "carrier_name": "DHL",
+      "is_domestic": false,
+      "is_international": false,
+      "status": {
+        "is_shipped": false
+      }
+    },
+    "order": {
+      "details": {
+        "amount": 9.5,
+        "currency": "EUR"
+      },
+      "id": "102"
+    },
+    "payment": {
+      "discount": 0,
+      "method": "paypal"
+    },
+    "shipping": {
+      "carrier": "DHL",
+      "shipped": false
+    },
+    "transaction": {
+      "is_high_value": false,
+      "reference_id": "102"
+    },
+    "user": {
+      "full_name": "Jane Smith"
+    }
   },
   {
-    "currency": "USD",
-    "discountAmount": 1.5,
-    "discounted": true,
-    "id": "103",
-    "shipped": true,
-    "total": 15.0
-  },
-  {
-    "currency": "EUR",
-    "discountAmount": 0,
-    "discounted": false,
-    "id": "104",
-    "shipped": false,
-    "total": 20.0
-  },
-  {
-    "currency": "USD",
-    "discountAmount": null,
-    "discounted": false,
-    "id": "105",
-    "shipped": true,
-    "total": 5.99
+    "billing": {
+      "currency_code": "USD",
+      "discount_applied": 1.5,
+      "has_discount": true,
+      "payment_type": "debit_card",
+      "total_amount": 15.0
+    },
+    "customer": {
+      "address": {
+        "city": "Seattle",
+        "country": "US",
+        "street": "789 Pine Rd"
+      },
+      "name": "Bob Johnson"
+    },
+    "delivery": {
+      "address": {
+        "city": "Seattle",
+        "country": "US",
+        "line1": "789 Pine Rd"
+      },
+      "carrier_name": "FedEx",
+      "is_domestic": true,
+      "is_international": false,
+      "status": {
+        "is_shipped": true
+      }
+    },
+    "order": {
+      "details": {
+        "amount": 15.0,
+        "currency": "USD"
+      },
+      "id": "103"
+    },
+    "payment": {
+      "discount": 1.5,
+      "method": "debit_card"
+    },
+    "shipping": {
+      "carrier": "FedEx",
+      "shipped": true
+    },
+    "transaction": {
+      "is_high_value": false,
+      "reference_id": "103"
+    },
+    "user": {
+      "full_name": "Bob Johnson"
+    }
   }
 ]

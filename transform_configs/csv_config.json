@@ -6,22 +6,32 @@
     "delimiter": ","
   },
   "output": {
-    "type": "csv",
-    "path": "./output/output.csv"
+    "type": "json",
+    "path": "./output/output.json"
   },
   "mapping": {
     "fields": {
-      "order_id": "id",
-      "amount": "total",
-      "currency": "currency",
-      "discount": "discountAmount",
-      "shipped": "shipped"
+      "order_id": "order.id",
+      "amount": "billing.total_amount",
+      "currency": "billing.currency_code",
+      "discount": "billing.discount_applied",
+      "shipped": "shipping.status.is_shipped"
     },
     "derived": {
-      "discounted": {
+      "billing.has_discount": {
         "op": "gt",
         "field": "discount",
         "value": 0
+      },
+      "order.is_high_value": {
+        "op": "gte",
+        "field": "amount",
+        "value": 15
+      },
+      "shipping.ready_to_ship": {
+        "op": "eq",
+        "field": "shipped",
+        "value": "true"
       }
     }
   }
