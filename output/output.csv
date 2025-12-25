@@ -1,0 +1,6 @@
+currency,discountAmount,discounted,id,shipped,total
+EUR,0,false,101,true,19.99
+EUR,1.50,false,102,false,9.50
+USD,,false,103,true,15
+EUR,2.00,false,104,false,
+USD,0,false,105,,5.99

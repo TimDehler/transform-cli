@@ -1,0 +1,28 @@
+{
+  "input": {
+    "type": "jsonl",
+    "path": "./input/input.jsonl",
+    "has_headers": true,
+    "delimiter": ","
+  },
+  "output": {
+    "type": "jsonl",
+    "path": "./output/output.jsonl"
+  },
+  "mapping": {
+    "fields": {
+      "order_id": "id",
+      "amount": "total",
+      "currency": "currency",
+      "discount": "discountAmount",
+      "shipped": "shipped"
+    },
+    "derived": {
+      "discounted": {
+        "op": "gt",
+        "field": "discount",
+        "value": 0
+      }
+    }
+  }
+}

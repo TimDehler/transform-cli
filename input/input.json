@@ -1,0 +1,36 @@
+[
+  {
+    "order_id": "101",
+    "amount": 25.50,
+    "currency": "USD",
+    "discount": 2.50,
+    "shipped": true
+  },
+  {
+    "order_id": "102",
+    "amount": 9.50,
+    "currency": "EUR",
+    "discount": 0,
+    "shipped": false
+  },
+  {
+    "order_id": "103",
+    "amount": 15.00,
+    "currency": "USD",
+    "discount": 1.50,
+    "shipped": true
+  },
+  {
+    "order_id": "104",
+    "amount": 20.00,
+    "currency": "EUR",
+    "discount": 0,
+    "shipped": false
+  },
+  {
+    "order_id": "105",
+    "amount": 5.99,
+    "currency": "USD",
+    "shipped": true
+  }
+]

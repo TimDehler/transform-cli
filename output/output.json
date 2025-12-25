@@ -1,0 +1,42 @@
+[
+  {
+    "currency": "USD",
+    "discountAmount": 2.5,
+    "discounted": true,
+    "id": "101",
+    "shipped": true,
+    "total": 25.5
+  },
+  {
+    "currency": "EUR",
+    "discountAmount": 0,
+    "discounted": false,
+    "id": "102",
+    "shipped": false,
+    "total": 9.5
+  },
+  {
+    "currency": "USD",
+    "discountAmount": 1.5,
+    "discounted": true,
+    "id": "103",
+    "shipped": true,
+    "total": 15.0
+  },
+  {
+    "currency": "EUR",
+    "discountAmount": 0,
+    "discounted": false,
+    "id": "104",
+    "shipped": false,
+    "total": 20.0
+  },
+  {
+    "currency": "USD",
+    "discountAmount": null,
+    "discounted": false,
+    "id": "105",
+    "shipped": true,
+    "total": 5.99
+  }
+]

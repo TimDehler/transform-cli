@@ -1,0 +1,28 @@
+{
+  "input": {
+    "type": "csv",
+    "path": "./input/input.csv",
+    "has_headers": true,
+    "delimiter": ","
+  },
+  "output": {
+    "type": "csv",
+    "path": "./output/output.csv"
+  },
+  "mapping": {
+    "fields": {
+      "order_id": "id",
+      "amount": "total",
+      "currency": "currency",
+      "discount": "discountAmount",
+      "shipped": "shipped"
+    },
+    "derived": {
+      "discounted": {
+        "op": "gt",
+        "field": "discount",
+        "value": 0
+      }
+    }
+  }
+}
